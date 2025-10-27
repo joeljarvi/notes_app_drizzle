@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "hej",
+    "body": "hej",
+    "favorite": false
+  },
+  {
+    "id": 1759996129591,
+    "title": "hello",
+    "body": "jhekl",
+    "favorite": true
+  },
+  {
+    "id": 1759996248722,
+    "title": "Titel:hej",
+    "body": "test",
+    "favorite": false
+  },
+  {
+    "id": 1759996792200,
+    "title": "hej hampe",
+    "body": "testing testing",
+    "favorite": false
+  },
+  {
+    "id": 1760001498803,
+    "title": "test igen nu då",
+    "body": "hallå",
+    "favorite": false
+  },
+  {
+    "id": 1760002545222,
+    "title": "Hello",
+    "body": "hello",
+    "favorite": true
+  }
+]
